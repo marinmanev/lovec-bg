@@ -635,7 +635,7 @@ fun AboutScreen(push: (Screen) -> Unit, pop: () -> Unit) {
             }
             OutlinedButton(onClick = { confirm = true }, modifier = Modifier.fillMaxWidth()) { Text("Изчисти напредъка") }
             Spacer(Modifier.height(8.dp))
-            Text("Версия 1.2", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text("Версия 1.3", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(Modifier.navigationBarsPadding())
         }
     }
