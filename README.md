@@ -16,4 +16,4 @@ Android приложение за теоретична подготовка на
     ./gradlew assembleRelease      # APK: app/build/outputs/apk/release/app-release.apk
     ./gradlew testDebugUnitTest    # тестове + снимки на екраните в screenshots/
 
-Ключът за подписване (`keystore/hunterbg.jks`) е само за разработка – за Google Play създайте собствен.
+Ключът за подписване не е в хранилището. За подписан release създайте `keystore.properties` в основната папка с `storeFile`, `storePassword`, `keyAlias` и `keyPassword`; без него release се сглобява неподписан.
