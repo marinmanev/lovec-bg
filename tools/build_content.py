@@ -96,6 +96,10 @@ for s in sections:
     assert counts.get(s["id"], 0) >= s["exam"], (s["title"], counts.get(s["id"]))
     print(s["id"], s["title"], "topics:", len(s["topics"]), "questions:", counts.get(s["id"]), "exam:", s["exam"])
 print("total questions", len(questions))
+import html as _html
+for c in credits:
+    for k in ("author", "license", "cap"):
+        c[k] = _html.unescape(_html.unescape(c.get(k, "")))
 out = root / "app/src/main/assets/content.json"
 out.parent.mkdir(parents=True, exist_ok=True)
 out.write_text(json.dumps({"sections": sections, "questions": questions, "credits": credits}, ensure_ascii=False), encoding="utf-8")

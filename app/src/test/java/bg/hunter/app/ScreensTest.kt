@@ -94,7 +94,7 @@ class ScreensTest {
         shot("30_atlas")
         rule.onNodeWithText("Дива свиня").performClick()
         shot("31_topic_photo")
-        rule.onNode(hasScrollAction()).performTouchInput { swipeUp(); swipeUp(); swipeUp() }
+        rule.onNode(hasScrollAction()).performTouchInput { repeat(6) { swipeUp() } }
         shot("32_topic_track")
         rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
         rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
