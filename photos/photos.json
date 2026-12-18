@@ -1,0 +1,513 @@
+{
+ "Cervus elaphus": {
+  "file": "cervus_elaphus.jpg",
+  "title": "File:Cervus elaphus LC0367.jpg",
+  "author": "Jörg Hempel",
+  "license": "CC BY-SA 3.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_LC0367.jpg"
+ },
+ "Dama dama": {
+  "file": "dama_dama.jpg",
+  "title": "File:Fallow deer in field.jpg",
+  "author": "Johann-Nikolaus Andreae",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fallow_deer_in_field.jpg"
+ },
+ "Capreolus capreolus": {
+  "file": "capreolus_capreolus.jpg",
+  "title": "File:Roe deer (Capreolus capreolus) young male Cumnor.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roe_deer_(Capreolus_capreolus)_young_male_Cumnor.jpg"
+ },
+ "Sus scrofa": {
+  "file": "sus_scrofa.jpg",
+  "title": "File:Wildschwein, Nähe Pulverstampftor (cropped).jpg",
+  "author": "Valentin Panzirsch",
+  "license": "CC BY-SA 3.0 at",
+  "page": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg"
+ },
+ "Ovis gmelini musimon": {
+  "file": "ovis_gmelini_musimon.jpg",
+  "title": "File:Europäischer Mufflon Ovis orientalis musimon Wildpark Poing-02.jpg",
+  "author": "Rufus46",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ischer_Mufflon_Ovis_orientalis_musimon_Wildpark_Poing-02.jpg"
+ },
+ "Canis lupus": {
+  "file": "canis_lupus.jpg",
+  "title": "File:Eurasian wolf 2.jpg",
+  "author": "User:Mas3cf",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+ },
+ "Lepus europaeus": {
+  "file": "lepus_europaeus.jpg",
+  "title": "File:2018.03.24.-01-Sandtorfer Aecker-Mannheim-Sandhofen--Feldhase.jpg",
+  "author": "Andreas Eichler",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2018.03.24.-01-Sandtorfer_Aecker-Mannheim-Sandhofen--Feldhase.jpg"
+ },
+ "Sciurus vulgaris": {
+  "file": "sciurus_vulgaris.jpg",
+  "title": "File:Eichhörnchen Düsseldorf Hofgarten edit.jpg",
+  "author": "Ray eye",
+  "license": "CC BY-SA 2.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Eichh%C3%B6rnchen_D%C3%BCsseldorf_Hofgarten_edit.jpg"
+ },
+ "Myocastor coypus": {
+  "file": "myocastor_coypus.jpg",
+  "title": "File:Ratao do banhado 1 REFON.jpg",
+  "author": "José Reynaldo da Fonseca",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Ratao_do_banhado_1_REFON.jpg"
+ },
+ "Canis aureus": {
+  "file": "canis_aureus.jpg",
+  "title": "File:Canis aureus syriacus 114837596.jpg",
+  "author": "Jan Ebr",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Canis_aureus_syriacus_114837596.jpg"
+ },
+ "Vulpes vulpes": {
+  "file": "vulpes_vulpes.jpg",
+  "title": "File:Portrait of a red fox in Rautas fjällurskog.jpg",
+  "author": "ClaudiaTen",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog.jpg"
+ },
+ "Nyctereutes procyonoides": {
+  "file": "nyctereutes_procyonoides.jpg",
+  "title": "File:Єнотовидний собака (Nyctereutes procyonoides).jpg",
+  "author": "Ryzhkov Sergey",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%D0%84%D0%BD%D0%BE%D1%82%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%B0%D0%BA%D0%B0_(Nyctereutes_procyonoides).jpg"
+ },
+ "Martes foina": {
+  "file": "martes_foina.jpg",
+  "title": "File:Steinmarder (cropped).jpg",
+  "author": "Steinmarder_01.jpg: Zefram derivative work: Mariomassone (talk)",
+  "license": "CC BY 2.0 de",
+  "page": "https://commons.wikimedia.org/wiki/File:Steinmarder_(cropped).jpg"
+ },
+ "Mustela putorius": {
+  "file": "mustela_putorius.jpg",
+  "title": "File:Mustela putorius 01-cropped.jpg",
+  "author": "Peter Trimming",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mustela_putorius_01-cropped.jpg"
+ },
+ "Meles meles": {
+  "file": "meles_meles.jpg",
+  "title": "File:Badger 25-07-09 closer.jpg",
+  "author": "Chris. P",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Badger_25-07-09_closer.jpg"
+ },
+ "Tetrao urogallus": {
+  "file": "tetrao_urogallus.jpg",
+  "title": "File:David Palmer Capercaillie.jpg",
+  "author": "David Palmer",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:David_Palmer_Capercaillie.jpg"
+ },
+ "Phasianus colchicus": {
+  "file": "phasianus_colchicus.jpg",
+  "title": "File:Phasianus colchicus Oulu 20200524 02.jpg",
+  "author": "Estormiz",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_Oulu_20200524_02.jpg"
+ },
+ "Perdix perdix": {
+  "file": "perdix_perdix.jpg",
+  "title": "File:Grey Partridge, Renesse, Netherlands.jpg",
+  "author": "Frank Vassen from Brussels, Belgium",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Grey_Partridge,_Renesse,_Netherlands.jpg"
+ },
+ "Alectoris graeca": {
+  "file": "alectoris_graeca.jpg",
+  "title": "File:Steinhuhn Alectoris graeca.jpg",
+  "author": "Richard Bartz, Munich aka Makro Freak",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Steinhuhn_Alectoris_graeca.jpg"
+ },
+ "Alectoris chukar": {
+  "file": "alectoris_chukar.jpg",
+  "title": "File:PikiWiki Israel 18870 Partridge.JPG",
+  "author": "דרור פייטלסון",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_18870_Partridge.JPG"
+ },
+ "Coturnix coturnix": {
+  "file": "coturnix_coturnix.jpg",
+  "title": "File:Coturnix coturnix, Somerset East District, Eastern Cape, South Africa 1.jpg",
+  "author": "baldcoot",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Coturnix_coturnix,_Somerset_East_District,_Eastern_Cape,_South_Africa_1.jpg"
+ },
+ "Numida meleagris": {
+  "file": "numida_meleagris.jpg",
+  "title": "File:Reichenow's helmeted guineafowl (Numida meleagris reichenowi) Serengeti.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Reichenow%27s_helmeted_guineafowl_(Numida_meleagris_reichenowi)_Serengeti.jpg"
+ },
+ "Columba palumbus": {
+  "file": "columba_palumbus.jpg",
+  "title": "File:2013.04.07.-03-Mannheim Vogelstang--Ringeltaube.jpg",
+  "author": "Andreas Eichler",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2013.04.07.-03-Mannheim_Vogelstang--Ringeltaube.jpg"
+ },
+ "Streptopelia turtur": {
+  "file": "streptopelia_turtur.jpg",
+  "title": "File:Streptopelia turtur Pinares de Rostrogordo.jpg",
+  "author": "Miguel González Novo from Melilla, Spain.",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Streptopelia_turtur_Pinares_de_Rostrogordo.jpg"
+ },
+ "Streptopelia decaocto": {
+  "file": "streptopelia_decaocto.jpg",
+  "title": "File:Tourterelle.jpg",
+  "author": "Filo gèn'",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tourterelle.jpg"
+ },
+ "Anser albifrons": {
+  "file": "anser_albifrons.jpg",
+  "title": "File:Anser albifrons albifrons Swallow Pond 1.jpg",
+  "author": "MPF",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anser_albifrons_albifrons_Swallow_Pond_1.jpg"
+ },
+ "Anas platyrhynchos": {
+  "file": "anas_platyrhynchos.jpg",
+  "title": "File:Anas platyrhynchos male female quadrat.jpg",
+  "author": "Richard Bartz",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg"
+ },
+ "Spatula querquedula": {
+  "file": "spatula_querquedula.jpg",
+  "title": "File:Anas querquedula, Leighton Moss, Lancs 1.jpg",
+  "author": "Gidzy from England",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anas_querquedula,_Leighton_Moss,_Lancs_1.jpg"
+ },
+ "Anas crecca": {
+  "file": "anas_crecca.jpg",
+  "title": "File:Eurasian teal.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_teal.jpg"
+ },
+ "Mareca penelope": {
+  "file": "mareca_penelope.jpg",
+  "title": "File:Eurasian Wigeon - male.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_Wigeon_-_male.jpg"
+ },
+ "Spatula clypeata": {
+  "file": "spatula_clypeata.jpg",
+  "title": "File:Northern Shoveler-Anas clypeata.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Shoveler-Anas_clypeata.jpg"
+ },
+ "Aythya fuligula": {
+  "file": "aythya_fuligula.jpg",
+  "title": "File:Tufted Duck 09 05 2025 02.jpg",
+  "author": "Alexis Lours",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tufted_Duck_09_05_2025_02.jpg"
+ },
+ "Anas acuta": {
+  "file": "anas_acuta.jpg",
+  "title": "File:Anas acuta 2005.01.10-10.18.52.jpg",
+  "author": "Zeimusu",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anas_acuta_2005.01.10-10.18.52.jpg"
+ },
+ "Fulica atra": {
+  "file": "fulica_atra.jpg",
+  "title": "File:Eurasian Coot 2023 11 25 03.jpg",
+  "author": "Alexis Lours",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurasian_Coot_2023_11_25_03.jpg"
+ },
+ "Scolopax rusticola": {
+  "file": "scolopax_rusticola.jpg",
+  "title": "File:Woodcock earthworm.jpg",
+  "author": "Ronald Slabke",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Woodcock_earthworm.jpg"
+ },
+ "Gallinago gallinago": {
+  "file": "gallinago_gallinago.jpg",
+  "title": "File:Gallinago gallinago Norfolk.jpg",
+  "author": "Edd deane from Swaffham, England",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gallinago_gallinago_Norfolk.jpg"
+ },
+ "Sturnus vulgaris": {
+  "file": "sturnus_vulgaris.jpg",
+  "title": "File:Common Starling (Sturnus vulgaris) Leek Wootton.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_Starling_(Sturnus_vulgaris)_Leek_Wootton.jpg"
+ },
+ "Pica pica": {
+  "file": "pica_pica.jpg",
+  "title": "File:2017.03.25.-28-Mannheim Vogelstang--Elster.jpg",
+  "author": "Andreas Eichler",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2017.03.25.-28-Mannheim_Vogelstang--Elster.jpg"
+ },
+ "Corvus cornix": {
+  "file": "corvus_cornix.jpg",
+  "title": "File:2017.07.04.-18-Scharmuetzelsee-Bad Saarow--Nebelkraehe.jpg",
+  "author": "Andreas Eichler",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2017.07.04.-18-Scharmuetzelsee-Bad_Saarow--Nebelkraehe.jpg"
+ },
+ "Corvus frugilegus": {
+  "file": "corvus_frugilegus.jpg",
+  "title": "File:Rook-Corvus frugilegus.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Rook-Corvus_frugilegus.jpg"
+ },
+ "Coloeus monedula": {
+  "file": "coloeus_monedula.jpg",
+  "title": "File:Nordic jackdaw (52563242448).jpg",
+  "author": "hedera.baltica from Wrocław, Poland",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nordic_jackdaw_(52563242448).jpg"
+ },
+ "Ursus arctos": {
+  "file": "ursus_arctos.jpg",
+  "title": "File:Brown-bear-in-spring.jpg",
+  "author": "Arsen Gushin",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Brown-bear-in-spring.jpg"
+ },
+ "Lutra lutra": {
+  "file": "lutra_lutra.jpg",
+  "title": "File:Fischotter, Lutra Lutra.JPG",
+  "author": "Bernard Landgraf",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fischotter,_Lutra_Lutra.JPG"
+ },
+ "Martes martes": {
+  "file": "martes_martes.jpg",
+  "title": "File:Pine Marten (48173751702).jpg",
+  "author": "caroline legg",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pine_Marten_(48173751702).jpg"
+ },
+ "Vormela peregusna": {
+  "file": "vormela_peregusna.jpg",
+  "title": "File:Marbled Polecat, Suzakskiy, Kazakhstan 1.jpg",
+  "author": "katharinegk",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marbled_Polecat,_Suzakskiy,_Kazakhstan_1.jpg"
+ },
+ "Mustela nivalis": {
+  "file": "mustela_nivalis.jpg",
+  "title": "File:Mustela nivalis -British Wildlife Centre-4.jpg",
+  "author": "Keven Law",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mustela_nivalis_-British_Wildlife_Centre-4.jpg"
+ },
+ "Pelecanus crispus": {
+  "file": "pelecanus_crispus.jpg",
+  "title": "File:Dalmatian Pelican Pelecanus crispus by Dr. Raju Kasambe DSCN6899 (3).jpg",
+  "author": "Dr. Raju Kasambe",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dalmatian_Pelican_Pelecanus_crispus_by_Dr._Raju_Kasambe_DSCN6899_(3).jpg"
+ },
+ "Pelecanus onocrotalus": {
+  "file": "pelecanus_onocrotalus.jpg",
+  "title": "File:Pelikan Walvis Bay.jpg",
+  "author": "Rui Ornelas from Lisboa, Portugal",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pelikan_Walvis_Bay.jpg"
+ },
+ "Microcarbo pygmaeus": {
+  "file": "microcarbo_pygmaeus.jpg",
+  "title": "File:Phalacrocorax pygmeus 1 (Martin Mecnarowski).jpg",
+  "author": "Martin Mecnarowski (http://www.photomecan.eu/)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Phalacrocorax_pygmeus_1_(Martin_Mecnarowski).jpg"
+ },
+ "Ciconia ciconia": {
+  "file": "ciconia_ciconia.jpg",
+  "title": "File:White stork (Ciconia ciconia) Białowieza.jpg",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+ },
+ "Ciconia nigra": {
+  "file": "ciconia_nigra.jpg",
+  "title": "File:Ciconia nigra -Kruger National Park-8.jpg",
+  "author": "Chris Eason",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ciconia_nigra_-Kruger_National_Park-8.jpg"
+ },
+ "Ardea cinerea": {
+  "file": "ardea_cinerea.jpg",
+  "title": "File:Il pescatore solitario.jpg",
+  "author": "Giacomo Cimino (foto.giacomocimino.workers.dev · @giacomociminoph)",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Il_pescatore_solitario.jpg"
+ },
+ "Cygnus olor": {
+  "file": "cygnus_olor.jpg",
+  "title": "File:2017.07.08.-17-Grosser Glubigsee-Wendisch Rietz--Hoeckerschwan mit Jungvogel.jpg",
+  "author": "Andreas Eichler",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2017.07.08.-17-Grosser_Glubigsee-Wendisch_Rietz--Hoeckerschwan_mit_Jungvogel.jpg"
+ },
+ "Branta ruficollis": {
+  "file": "branta_ruficollis.jpg",
+  "title": "File:Red-breasted goose arp.jpg",
+  "author": "Adrian Pingstone (Arpingstone)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Red-breasted_goose_arp.jpg"
+ },
+ "Anser erythropus": {
+  "file": "anser_erythropus.jpg",
+  "title": "File:Anser erythropus.jpg",
+  "author": "BS Thurner Hof",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anser_erythropus.jpg"
+ },
+ "Mareca strepera": {
+  "file": "mareca_strepera.jpg",
+  "title": "File:Gadwall-Anas-strepera.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Gadwall-Anas-strepera.jpg"
+ },
+ "Aythya nyroca": {
+  "file": "aythya_nyroca.jpg",
+  "title": "File:Moretta Tabaccata - Ferruginous Duck - Aythya nyroca.jpg",
+  "author": "Alessandro Musicorio",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moretta_Tabaccata_-_Ferruginous_Duck_-_Aythya_nyroca.jpg"
+ },
+ "Tadorna tadorna": {
+  "file": "tadorna_tadorna.jpg",
+  "title": "File:Common Shellduck (Tadorna tadorna) (26499348215).jpg",
+  "author": "Bernard DUPONT from FRANCE",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Common_Shelduck_(Tadorna_tadorna)_(26499348215).jpg"
+ },
+ "Aquila heliaca": {
+  "file": "aquila_heliaca.jpg",
+  "title": "File:Eastern Imperial Eagle.jpg",
+  "author": "Sumeet Moghe",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eastern_Imperial_Eagle.jpg"
+ },
+ "Gyps fulvus": {
+  "file": "gyps_fulvus.jpg",
+  "title": "File:Gyps fulvus in flight - Spain.jpg",
+  "author": "Pierre Dalous",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gyps_fulvus_in_flight_-_Spain.jpg"
+ },
+ "Milvus migrans": {
+  "file": "milvus_migrans.jpg",
+  "title": "File:Black kite (milvus migrans).jpg",
+  "author": "Вых Пыхманн",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Black_kite_(milvus_migrans).jpg"
+ },
+ "Buteo buteo": {
+  "file": "buteo_buteo.jpg",
+  "title": "File:2018.09.26.-02-D67E2-Charcier--Maeusebussard.jpg",
+  "author": "Eichler, Andreas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2018.09.26.-02-D67E2-Charcier--Maeusebussard.jpg"
+ },
+ "Accipiter gentilis": {
+  "file": "accipiter_gentilis.jpg",
+  "title": "File:Northern Goshawk ad M2.jpg",
+  "author": "Norbert Kenntner, Berlin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Northern_Goshawk_ad_M2.jpg"
+ },
+ "Falco peregrinus": {
+  "file": "falco_peregrinus.jpg",
+  "title": "File:Falco peregrinus m Humber Bay Park Toronto.jpg",
+  "author": "Mykola Swarnyk",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg"
+ },
+ "Otis tarda": {
+  "file": "otis_tarda.jpg",
+  "title": "File:Drofa (1).jpg",
+  "author": "Администрация Волгоградской области",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drofa_(1).jpg"
+ },
+ "Crex crex": {
+  "file": "crex_crex.jpg",
+  "title": "File:Crex crex, Beachy Head 1.jpg",
+  "author": "Ron Knight from Seaford, East Sussex, United Kingdom",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Crex_crex,_Beachy_Head_1.jpg"
+ },
+ "Vanellus vanellus": {
+  "file": "vanellus_vanellus.jpg",
+  "title": "File:2018.09.10.-06-Lac du Der Chantecoq-Giffaumont-Champaubert--Kiebitz.jpg",
+  "author": "Eichler, Andreas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2018.09.10.-06-Lac_du_Der_Chantecoq-Giffaumont-Champaubert--Kiebitz.jpg"
+ },
+ "Columba oenas": {
+  "file": "columba_oenas.jpg",
+  "title": "File:Columba oenas0.jpg",
+  "author": "MPF",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Columba_oenas0.jpg"
+ },
+ "Columba livia": {
+  "file": "columba_livia.jpg",
+  "title": "File:Columba livia (Rock Dove, wild), Duncansby Head, Caithness, Scotland 1.jpg",
+  "author": "william_stephens",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg"
+ },
+ "Bubo bubo": {
+  "file": "bubo_bubo.jpg",
+  "title": "File:Bubo bubo 3 (Martin Mecnarowski).jpg",
+  "author": "Martin Mecnarowski (http://www.photomecan.eu/)",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bubo_bubo_3_(Martin_Mecnarowski).jpg"
+ },
+ "Strix aluco": {
+  "file": "strix_aluco.jpg",
+  "title": "File:Waldkauz-Strix aluco.jpg",
+  "author": "Andreas Trepte",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Waldkauz-Strix_aluco.jpg"
+ },
+ "Rupicapra rupicapra": {
+  "file": "rupicapra_rupicapra.jpg",
+  "title": "File:Rupicapra rupicapra 0.jpg",
+  "author": "Andreas Tille",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rupicapra_rupicapra_0.jpg"
+ },
+ "Felis silvestris": {
+  "file": "felis_silvestris.jpg",
+  "title": "File:Felis silvestris silvestris Luc Viatour.jpg",
+  "author": "Lviatour",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_Luc_Viatour.jpg"
+ }
+}

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.HunterBG" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#2E5E3A</item>
+        <item name="android:windowBackground">#FBFAF5</item>
+    </style>
+</resources>
